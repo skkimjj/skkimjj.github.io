@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" font-family="'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <rect x="1" y="1" width="718" height="478" rx="10" fill="#f7f8fa" stroke="#e5e7eb"/>
+  <text x="360" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1d24">구간별 수익률 — NAV와 비교지수</text>
+  <text x="360" y="56" text-anchor="middle" font-size="12" fill="#6b7280">KoAct 바이오헬스케어액티브 NAV · iSelect 바이오헬스케어 PR 지수 · 분배금 미포함 · 같은 눈금</text>
+  <rect x="52" y="210" width="616" height="1" fill="#c9ced6"/>
+  <text x="46" y="214" text-anchor="end" font-size="12" fill="#6b7280">0</text>
+  <!-- 2025.12.4~2026.2.27: NAV 1.84 / 지수 6.75 -->
+  <path d="M70 210 V206.1 A3 3 0 0 1 73 203.1 H129 A3 3 0 0 1 132 206.1 V210 Z" fill="#0f4bd8" fill-opacity="0.4"/>
+  <text x="101" y="195.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1d24">+1.84%</text>
+  <path d="M138 210 V187.7 A3 3 0 0 1 141 184.7 H197 A3 3 0 0 1 200 187.7 V210 Z" fill="#0f4bd8" fill-opacity="0.4"/>
+  <text x="169" y="176.7" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1d24">+6.75%</text>
+  <text x="101" y="418" text-anchor="middle" font-size="11" fill="#6b7280">NAV</text><text x="169" y="418" text-anchor="middle" font-size="11" fill="#6b7280">비교지수</text>
+  <text x="135" y="440" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">2025.12.4~2026.2.27</text><text x="135" y="456" text-anchor="middle" font-size="11" fill="#6b7280">(상승기)</text>
+  <!-- 2.27~6.30: NAV -31.61 / 지수 -26.56 -->
+  <path d="M222 211 V326.5 A3 3 0 0 0 225 329.5 H281 A3 3 0 0 0 284 326.5 V211 Z" fill="#b43c3c" fill-opacity="0.45"/>
+  <text x="253" y="346.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1d24">−31.61%</text>
+  <path d="M290 211 V307.6 A3 3 0 0 0 293 310.6 H349 A3 3 0 0 0 352 307.6 V211 Z" fill="#b43c3c" fill-opacity="0.45"/>
+  <text x="321" y="327.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1d24">−26.56%</text>
+  <text x="253" y="418" text-anchor="middle" font-size="11" fill="#6b7280">NAV</text><text x="321" y="418" text-anchor="middle" font-size="11" fill="#6b7280">비교지수</text>
+  <text x="287" y="440" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">2.27~6.30</text><text x="287" y="456" text-anchor="middle" font-size="11" fill="#6b7280">(하락기)</text>
+  <!-- 6.30~10.30: NAV -35.87 / 지수 -20.18 -->
+  <path d="M374 211 V342.5 A3 3 0 0 0 377 345.5 H433 A3 3 0 0 0 436 342.5 V211 Z" fill="#b43c3c" fill-opacity="0.45"/>
+  <text x="405" y="362.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1d24">−35.87%</text>
+  <path d="M442 211 V283.7 A3 3 0 0 0 445 286.7 H501 A3 3 0 0 0 504 283.7 V211 Z" fill="#b43c3c" fill-opacity="0.45"/>
+  <text x="473" y="303.7" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1d24">−20.18%</text>
+  <text x="405" y="418" text-anchor="middle" font-size="11" fill="#6b7280">NAV</text><text x="473" y="418" text-anchor="middle" font-size="11" fill="#6b7280">비교지수</text>
+  <text x="439" y="440" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">6.30~10.30</text><text x="439" y="456" text-anchor="middle" font-size="11" fill="#6b7280">(하락기)</text>
+  <!-- 10.30~12.4: NAV 13.94 / 지수 7.15 -->
+  <path d="M526 210 V160.7 A3 3 0 0 1 529 157.7 H585 A3 3 0 0 1 588 160.7 V210 Z" fill="#0f4bd8" fill-opacity="0.4"/>
+  <text x="557" y="149.7" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1d24">+13.94%</text>
+  <path d="M594 210 V186.2 A3 3 0 0 1 597 183.2 H653 A3 3 0 0 1 656 186.2 V210 Z" fill="#0f4bd8" fill-opacity="0.4"/>
+  <text x="625" y="175.2" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1d24">+7.15%</text>
+  <text x="557" y="418" text-anchor="middle" font-size="11" fill="#6b7280">NAV</text><text x="625" y="418" text-anchor="middle" font-size="11" fill="#6b7280">비교지수</text>
+  <text x="591" y="440" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">10.30~12.4</text><text x="591" y="456" text-anchor="middle" font-size="11" fill="#6b7280">(반등기)</text>
+</svg>
