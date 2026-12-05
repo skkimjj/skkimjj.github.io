@@ -574,6 +574,13 @@
       "seriesOrder": 17,
       "naver_url": "https://blog.naver.com/hdglace/224502381715",
       "published": "2026-12-03"
+    },
+    "data-go-kr-stock-api": {
+      "title": "공공데이터포털 주식시세 API 신청 방법 — 받을 수 있는 데이터와 갱신 시점",
+      "series": "실전 도구",
+      "seriesOrder": 25,
+      "naver_url": "https://blog.naver.com/hdglace/224504816075",
+      "published": "2026-12-05"
     }
   }
 }
