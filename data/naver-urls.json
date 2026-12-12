@@ -602,6 +602,13 @@
       "seriesOrder": 12,
       "naver_url": "https://blog.naver.com/hdglace/224510945149",
       "published": "2026-12-10"
+    },
+    "securities-open-api": {
+      "title": "증권사 Open API로 실시간 시세·투자자별 매매 받기 — 한국투자·키움·LS·토스 비교",
+      "series": "실전 도구",
+      "seriesOrder": 24,
+      "naver_url": "https://blog.naver.com/hdglace/224513329338",
+      "published": "2026-12-12"
     }
   }
 }
