@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" font-family="'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <rect x="1" y="1" width="718" height="398" rx="10" fill="#f7f8fa" stroke="#e5e7eb"/>
+  <text x="360" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1d24">코스피 월별 평균 수익률(2006~2025년)</text>
+  <text x="360" y="56" text-anchor="middle" font-size="12" fill="#6b7280">각 월 20개 값의 산술평균 · 월말 종가 기준 · 파랑 = 플러스, 붉은색 = 마이너스</text>
+  <rect x="52" y="200" width="628" height="1" fill="#c9ced6"/>
+  <text x="46" y="204" text-anchor="end" font-size="12" fill="#6b7280">0</text>
+  <line x1="52" y1="175.6" x2="680" y2="175.6" stroke="#9aa1ad" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="58" y="169.6" text-anchor="start" font-size="11" fill="#6b7280">전체 평균 +0.61%</text>
+  <path d="M72.7 201 V211.2 A3 3 0 0 0 75.7 214.2 H103.7 A3 3 0 0 0 106.7 211.2 V201 Z" fill="#b43c3c" fill-opacity="0.45"/>
+  <text x="89.7" y="231.2" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">−0.33%</text>
+  <text x="89.7" y="330" text-anchor="middle" font-size="13" fill="#6b7280">1월</text>
+  <path d="M124.0 200 V198.0 H158.0 V200 Z" fill="#0f4bd8" fill-opacity="0.4"/>
+  <text x="141.0" y="190.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">+0.05%</text>
+  <text x="141.0" y="330" text-anchor="middle" font-size="13" fill="#6b7280">2월</text>
+  <path d="M175.3 200 V137.0 A3 3 0 0 1 178.3 134.0 H206.3 A3 3 0 0 1 209.3 137.0 V200 Z" fill="#0f4bd8" fill-opacity="0.4"/>
+  <text x="192.3" y="126.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">+1.65%</text>
+  <text x="192.3" y="330" text-anchor="middle" font-size="13" fill="#6b7280">3월</text>
+  <path d="M226.7 200 V85.0 A3 3 0 0 1 229.7 82.0 H257.7 A3 3 0 0 1 260.7 85.0 V200 Z" fill="#0f4bd8" fill-opacity="0.4"/>
+  <text x="243.7" y="74.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">+2.95%</text>
+  <text x="243.7" y="330" text-anchor="middle" font-size="13" fill="#6b7280">4월</text>
+  <path d="M278.0 200 V197.2 H312.0 V200 Z" fill="#0f4bd8" fill-opacity="0.4"/>
+  <text x="295.0" y="189.2" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">+0.07%</text>
+  <text x="295.0" y="330" text-anchor="middle" font-size="13" fill="#6b7280">5월</text>
+  <path d="M329.3 201 V202.6 H363.3 V201 Z" fill="#b43c3c" fill-opacity="0.45"/>
+  <text x="346.3" y="219.6" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">−0.04%</text>
+  <text x="346.3" y="330" text-anchor="middle" font-size="13" fill="#6b7280">6월</text>
+  <path d="M380.7 200 V119.0 A3 3 0 0 1 383.7 116.0 H411.7 A3 3 0 0 1 414.7 119.0 V200 Z" fill="#0f4bd8" fill-opacity="0.4"/>
+  <text x="397.7" y="108.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">+2.10%</text>
+  <text x="397.7" y="330" text-anchor="middle" font-size="13" fill="#6b7280">7월</text>
+  <path d="M432.0 201 V250.4 A3 3 0 0 0 435.0 253.4 H463.0 A3 3 0 0 0 466.0 250.4 V201 Z" fill="#b43c3c" fill-opacity="0.45"/>
+  <text x="449.0" y="270.4" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">−1.31%</text>
+  <text x="449.0" y="330" text-anchor="middle" font-size="13" fill="#6b7280">8월</text>
+  <path d="M483.3 200 V185.0 A3 3 0 0 1 486.3 182.0 H514.3 A3 3 0 0 1 517.3 185.0 V200 Z" fill="#0f4bd8" fill-opacity="0.4"/>
+  <text x="500.3" y="174.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">+0.45%</text>
+  <text x="500.3" y="330" text-anchor="middle" font-size="13" fill="#6b7280">9월</text>
+  <path d="M534.7 201 V225.6 A3 3 0 0 0 537.7 228.6 H565.7 A3 3 0 0 0 568.7 225.6 V201 Z" fill="#b43c3c" fill-opacity="0.45"/>
+  <text x="551.7" y="245.6" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">−0.69%</text>
+  <text x="551.7" y="330" text-anchor="middle" font-size="13" fill="#6b7280">10월</text>
+  <path d="M586.0 200 V178.6 A3 3 0 0 1 589.0 175.6 H617.0 A3 3 0 0 1 620.0 178.6 V200 Z" fill="#0f4bd8" fill-opacity="0.4"/>
+  <text x="603.0" y="167.6" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">+0.61%</text>
+  <text x="603.0" y="330" text-anchor="middle" font-size="13" fill="#6b7280">11월</text>
+  <path d="M637.3 200 V131.0 A3 3 0 0 1 640.3 128.0 H668.3 A3 3 0 0 1 671.3 131.0 V200 Z" fill="#0f4bd8" fill-opacity="0.4"/>
+  <text x="654.3" y="120.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">+1.80%</text>
+  <text x="654.3" y="330" text-anchor="middle" font-size="13" fill="#6b7280">12월</text>
+  <text x="360" y="372" text-anchor="middle" font-size="11" fill="#6b7280">자료: 네이버페이 증권 코스피 월봉(2026년 12월 17일 조회)으로 본 공부방 계산 · 배당 제외 가격지수</text>
+</svg>
