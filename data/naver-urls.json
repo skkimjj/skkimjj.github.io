@@ -623,6 +623,13 @@
       "seriesOrder": 16,
       "naver_url": "https://blog.naver.com/hdglace/224516594903",
       "published": "2026-12-15"
+    },
+    "kospi-monthly-seasonality": {
+      "title": "코스피 월별 수익률 20년 실측 — 1월 효과·연말 랠리는 있었나",
+      "series": "시장 읽기",
+      "seriesOrder": 17,
+      "naver_url": "https://blog.naver.com/hdglace/224519990390",
+      "published": "2026-12-17"
     }
   }
 }
