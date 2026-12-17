@@ -39,8 +39,8 @@
   <path d="M586.0 200 V178.6 A3 3 0 0 1 589.0 175.6 H617.0 A3 3 0 0 1 620.0 178.6 V200 Z" fill="#0f4bd8" fill-opacity="0.4"/>
   <text x="603.0" y="167.6" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">+0.61%</text>
   <text x="603.0" y="330" text-anchor="middle" font-size="13" fill="#6b7280">11월</text>
-  <path d="M637.3 200 V131.0 A3 3 0 0 1 640.3 128.0 H668.3 A3 3 0 0 1 671.3 131.0 V200 Z" fill="#0f4bd8" fill-opacity="0.4"/>
-  <text x="654.3" y="120.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">+1.80%</text>
+  <path d="M637.3 200 V130.6 A3 3 0 0 1 640.3 127.6 H668.3 A3 3 0 0 1 671.3 130.6 V200 Z" fill="#0f4bd8" fill-opacity="0.4"/>
+  <text x="654.3" y="119.6" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1d24">+1.81%</text>
   <text x="654.3" y="330" text-anchor="middle" font-size="13" fill="#6b7280">12월</text>
   <text x="360" y="372" text-anchor="middle" font-size="11" fill="#6b7280">자료: 네이버페이 증권 코스피 월봉(2026년 12월 17일 조회)으로 본 공부방 계산 · 배당 제외 가격지수</text>
 </svg>
