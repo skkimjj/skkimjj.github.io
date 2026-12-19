@@ -630,6 +630,13 @@
       "seriesOrder": 17,
       "naver_url": "https://blog.naver.com/hdglace/224519990390",
       "published": "2026-12-17"
+    },
+    "bok-ecos-data": {
+      "title": "한국은행 ECOS 사용법 — 기준금리·국고채 금리·환율 엑셀과 Open API",
+      "series": "실전 도구",
+      "seriesOrder": 26,
+      "naver_url": "https://blog.naver.com/hdglace/224522700842",
+      "published": "2026-12-19"
     }
   }
 }
