@@ -224,7 +224,7 @@ seriesOrder: 17
 
 ## 다음 편에서는
 
-다음 공부방 글에서는 **한국은행 ECOS 경제통계 받는 법 — 금리·환율 데이터 엑셀과 API**를 다룹니다. 한국은행 ECOS(Economic Statistics System, 경제통계시스템)에서 기준금리·국고채 금리·환율 통계를 찾아 엑셀로 내려받는 경로와 Open API 신청 방법을 정리하겠습니다.
+다음 공부방 글에서는 [**한국은행 ECOS 사용법 — 기준금리·국고채 금리·환율 엑셀과 Open API**](/learn/bok-ecos-data/)를 다룹니다. 한국은행 ECOS(Economic Statistics System, 경제통계시스템)에서 기준금리·국고채 금리·환율 통계를 찾아 엑셀로 내려받는 경로와 Open API 신청 방법을 정리하겠습니다.
 
 ---
 
