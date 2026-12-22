@@ -644,6 +644,13 @@
       "seriesOrder": 7,
       "naver_url": "https://blog.naver.com/hdglace/224523642962",
       "published": "2026-12-20"
+    },
+    "vkospi-regime-forward-returns": {
+      "title": "VKOSPI 구간별 한 달 뒤 코스피 실측 — 공포지수 40·60을 넘은 뒤 올랐나",
+      "series": "시장 읽기",
+      "seriesOrder": 18,
+      "naver_url": "https://blog.naver.com/hdglace/224526211257",
+      "published": "2026-12-22"
     }
   }
 }
