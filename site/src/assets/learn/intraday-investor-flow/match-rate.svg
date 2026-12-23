@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" font-family="'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <rect x="1" y="1" width="718" height="418" rx="10" fill="#f7f8fa" stroke="#e5e7eb"/>
+  <text x="360" y="36" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1d24">외국인 잠정치와 확정치의 방향 일치율 — 회차별</text>
+  <path d="M70 320.0 H690" stroke="#e5e7eb" stroke-width="1" fill="none"/><text x="62" y="324.0" text-anchor="end" font-size="12" fill="#6b7280">0%</text>
+  <path d="M70 260.0 H690" stroke="#e5e7eb" stroke-width="1" fill="none"/><text x="62" y="264.0" text-anchor="end" font-size="12" fill="#6b7280">25%</text>
+  <path d="M70 200.0 H690" stroke="#9aa0aa" stroke-width="1" stroke-dasharray="6 5" fill="none"/><text x="62" y="204.0" text-anchor="end" font-size="12" fill="#6b7280">50%</text>
+  <path d="M70 140.0 H690" stroke="#e5e7eb" stroke-width="1" fill="none"/><text x="62" y="144.0" text-anchor="end" font-size="12" fill="#6b7280">75%</text>
+  <path d="M70 80.0 H690" stroke="#e5e7eb" stroke-width="1" fill="none"/><text x="62" y="84.0" text-anchor="end" font-size="12" fill="#6b7280">100%</text>
+  <polyline points="95.0,196.6 151.0,184.9 281.7,184.2 524.3,178.9 655.0,176.2" fill="none" stroke="#0f4bd8" stroke-width="2.5"/>
+  <circle cx="95.0" cy="196.6" r="5" fill="#0f4bd8"/><text x="95.0" y="182.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1d24">51.4%</text><text x="95.0" y="344" text-anchor="middle" font-size="13" fill="#6b7280">09:30</text>
+  <circle cx="151.0" cy="184.9" r="5" fill="#0f4bd8"/><text x="151.0" y="170.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1d24">56.3%</text><text x="151.0" y="344" text-anchor="middle" font-size="13" fill="#6b7280">10:00</text>
+  <circle cx="281.7" cy="184.2" r="5" fill="#0f4bd8"/><text x="281.7" y="170.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1d24">56.6%</text><text x="281.7" y="344" text-anchor="middle" font-size="13" fill="#6b7280">11:10</text>
+  <circle cx="524.3" cy="178.9" r="5" fill="#0f4bd8"/><text x="524.3" y="164.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1d24">58.8%</text><text x="524.3" y="344" text-anchor="middle" font-size="13" fill="#6b7280">13:20</text>
+  <circle cx="655.0" cy="176.2" r="5" fill="#0f4bd8"/><text x="655.0" y="162.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1d24">59.9%</text><text x="655.0" y="344" text-anchor="middle" font-size="13" fill="#6b7280">14:30</text>
+  <text x="360" y="376" text-anchor="middle" font-size="11" fill="#6b7280">순매수·순매도 방향이 최종 확정치와 같았던 비율 · 점선 = 50% · 코스피 시가총액 상위 20종목(우선주 제외)</text>
+  <text x="360" y="396" text-anchor="middle" font-size="11" fill="#6b7280">2026년 11월 24일~12월 23일 22거래일, 회차별 382~398건 · 자료: 유안타증권 시장속보, 네이버페이 증권</text>
+</svg>
