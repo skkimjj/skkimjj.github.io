@@ -651,6 +651,13 @@
       "seriesOrder": 18,
       "naver_url": "https://blog.naver.com/hdglace/224526211257",
       "published": "2026-12-22"
+    },
+    "intraday-investor-flow": {
+      "title": "장중 외국인·기관 잠정 집계 — 몇 시에 나오고 확정치와 얼마나 다른가",
+      "series": "개념 한 조각",
+      "seriesOrder": 14,
+      "naver_url": "https://blog.naver.com/hdglace/224529515182",
+      "published": "2026-12-24"
     }
   }
 }
