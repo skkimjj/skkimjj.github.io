@@ -158,7 +158,7 @@ DART에서는 회사명으로 검색한 뒤 **가장 최근에 제출된** 증�
 
 (경쟁률은 '대 1', 공모가 위치는 희망 범위 대비 확정 공모가, 등락률은 공모가 대비 정규장 종가. 제논·데스틴파워·다비오·인터엑스의 수요예측 경쟁률은 줄어든 기관 물량 기준)
 
-![일반청약 경쟁률과 상장 첫날 등락률 — 18곳](../../../assets/learn/ipo-calendar-and-competition-rate/rate-vs-first-day.svg)
+![일반청약 경쟁률과 상장 첫날 등락률 — 18곳](../../assets/learn/ipo-calendar-and-competition-rate/rate-vs-first-day.svg)
 
 자료에서 확인되는 내용은 세 가지입니다.
 
