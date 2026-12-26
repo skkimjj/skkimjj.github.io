@@ -7,12 +7,12 @@
   <text x="78" y="243.8" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">75개</text>
   <text x="78" y="341" text-anchor="middle" font-size="13" fill="#1a1d24">−50%</text>
   <text x="78" y="358" text-anchor="middle" font-size="13" fill="#1a1d24">미만</text>
-  <path d="M118 320 V192.1 A3 3 0 0 1 121 189.1 H175 A3 3 0 0 1 178 192.1 V320 Z" fill="#b43c3c" fill-opacity="0.35"/>
-  <text x="148" y="181.1" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">144개</text>
+  <path d="M118 320 V193.0 A3 3 0 0 1 121 190.0 H175 A3 3 0 0 1 178 193.0 V320 Z" fill="#b43c3c" fill-opacity="0.35"/>
+  <text x="148" y="182.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">143개</text>
   <text x="148" y="341" text-anchor="middle" font-size="13" fill="#1a1d24">−50~</text>
   <text x="148" y="358" text-anchor="middle" font-size="13" fill="#1a1d24">−30%</text>
-  <path d="M188 320 V113.0 A3 3 0 0 1 191 110.0 H245 A3 3 0 0 1 248 113.0 V320 Z" fill="#b43c3c" fill-opacity="0.35"/>
-  <text x="218" y="102.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">231개</text>
+  <path d="M188 320 V112.1 A3 3 0 0 1 191 109.1 H245 A3 3 0 0 1 248 112.1 V320 Z" fill="#b43c3c" fill-opacity="0.35"/>
+  <text x="218" y="101.1" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">232개</text>
   <text x="218" y="341" text-anchor="middle" font-size="13" fill="#1a1d24">−30~</text>
   <text x="218" y="358" text-anchor="middle" font-size="13" fill="#1a1d24">−10%</text>
   <path d="M258 320 V225.7 A3 3 0 0 1 261 222.7 H315 A3 3 0 0 1 318 225.7 V320 Z" fill="#b43c3c" fill-opacity="0.35"/>
