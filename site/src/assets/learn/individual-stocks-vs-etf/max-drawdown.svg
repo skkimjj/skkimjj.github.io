@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" font-family="'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <rect x="1" y="1" width="718" height="418" rx="10" fill="#f7f8fa" stroke="#e5e7eb"/>
+  <text x="360" y="36" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1d24">2026년 최고가에서 가장 크게 내린 폭</text>
+  <text x="360" y="60" text-anchor="middle" font-size="13" fill="#6b7280">종가 기준, 배당·분배금 제외 · 위쪽 선이 최고가(0%)</text>
+  <rect x="40" y="119" width="640" height="1" fill="#c9ced6"/>
+  <path d="M52 120 V180.6 A3 3 0 0 0 55 183.6 H119 A3 3 0 0 0 122 180.6 V120 Z" fill="#b43c3c" fill-opacity="0.35"/>
+  <text x="87.0" y="202.6" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">−21.2%</text>
+  <text x="87.0" y="90" text-anchor="middle" font-size="13" fill="#1a1d24">필수소비재</text>
+  <text x="87.0" y="107" text-anchor="middle" font-size="13" fill="#1a1d24">ETF</text>
+  <path d="M143 120 V194.1 A3 3 0 0 0 146 197.1 H210 A3 3 0 0 0 213 194.1 V120 Z" fill="#b43c3c" fill-opacity="0.35"/>
+  <text x="178.0" y="216.1" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">−25.7%</text>
+  <text x="178.0" y="90" text-anchor="middle" font-size="13" fill="#1a1d24">은행</text>
+  <text x="178.0" y="107" text-anchor="middle" font-size="13" fill="#1a1d24">ETF</text>
+  <path d="M234 120 V216.9 A3 3 0 0 0 237 219.9 H301 A3 3 0 0 0 304 216.9 V120 Z" fill="#b43c3c" fill-opacity="0.35"/>
+  <text x="269.0" y="238.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">−33.3%</text>
+  <text x="269.0" y="90" text-anchor="middle" font-size="13" fill="#1a1d24">200</text>
+  <text x="269.0" y="107" text-anchor="middle" font-size="13" fill="#1a1d24">동일가중</text>
+  <path d="M325 120 V261.9 A3 3 0 0 0 328 264.9 H392 A3 3 0 0 0 395 261.9 V120 Z" fill="#b43c3c" fill-opacity="0.35"/>
+  <text x="360.0" y="283.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">−48.3%</text>
+  <text x="360.0" y="90" text-anchor="middle" font-size="13" fill="#1a1d24">종목</text>
+  <text x="360.0" y="107" text-anchor="middle" font-size="13" fill="#1a1d24">중앙값</text>
+  <path d="M416 120 V269.1 A3 3 0 0 0 419 272.1 H483 A3 3 0 0 0 486 269.1 V120 Z" fill="#b43c3c" fill-opacity="0.35"/>
+  <text x="451.0" y="291.1" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">−50.7%</text>
+  <text x="451.0" y="90" text-anchor="middle" font-size="13" fill="#1a1d24">KODEX</text>
+  <text x="451.0" y="107" text-anchor="middle" font-size="13" fill="#1a1d24">200</text>
+  <path d="M507 120 V288.9 A3 3 0 0 0 510 291.9 H574 A3 3 0 0 0 577 288.9 V120 Z" fill="#b43c3c" fill-opacity="0.35"/>
+  <text x="542.0" y="310.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">−57.3%</text>
+  <text x="542.0" y="90" text-anchor="middle" font-size="13" fill="#1a1d24">반도체</text>
+  <text x="542.0" y="107" text-anchor="middle" font-size="13" fill="#1a1d24">ETF</text>
+  <path d="M598 120 V360.0 A3 3 0 0 0 601 363.0 H665 A3 3 0 0 0 668 360.0 V120 Z" fill="#b43c3c" fill-opacity="0.35"/>
+  <text x="633.0" y="382.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">−81.0%</text>
+  <text x="633.0" y="90" text-anchor="middle" font-size="13" fill="#1a1d24">레버리지</text>
+  <text x="633.0" y="107" text-anchor="middle" font-size="13" fill="#1a1d24">ETF</text>
+</svg>
