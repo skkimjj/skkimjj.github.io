@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" font-family="'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <rect x="1" y="1" width="718" height="418" rx="10" fill="#f7f8fa" stroke="#e5e7eb"/>
+  <text x="360" y="36" text-anchor="middle" font-size="19" font-weight="700" fill="#1a1d24">종목 수별 하루 등락률의 표준편차</text>
+  <text x="360" y="60" text-anchor="middle" font-size="13" fill="#6b7280">2026년 · 무작위 1만 번의 중앙값(818개 전체는 1회 계산)</text>
+  <rect x="40" y="360" width="640" height="1" fill="#c9ced6"/>
+  <path d="M52 360 V113.2 A3 3 0 0 1 55 110.2 H119 A3 3 0 0 1 122 113.2 V360 Z" fill="#0f4bd8" fill-opacity="0.35"/>
+  <text x="87" y="101.2" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">3.33%</text>
+  <text x="87" y="382" text-anchor="middle" font-size="13" fill="#1a1d24">1개</text>
+  <path d="M143 360 V164.2 A3 3 0 0 1 146 161.2 H210 A3 3 0 0 1 213 164.2 V360 Z" fill="#0f4bd8" fill-opacity="0.35"/>
+  <text x="178" y="152.2" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">2.65%</text>
+  <text x="178" y="382" text-anchor="middle" font-size="13" fill="#1a1d24">3개</text>
+  <path d="M234 360 V180.8 A3 3 0 0 1 237 177.8 H301 A3 3 0 0 1 304 180.8 V360 Z" fill="#0f4bd8" fill-opacity="0.35"/>
+  <text x="269" y="168.8" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">2.43%</text>
+  <text x="269" y="382" text-anchor="middle" font-size="13" fill="#1a1d24">5개</text>
+  <path d="M325 360 V194.2 A3 3 0 0 1 328 191.2 H392 A3 3 0 0 1 395 194.2 V360 Z" fill="#0f4bd8" fill-opacity="0.35"/>
+  <text x="360" y="182.2" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">2.25%</text>
+  <text x="360" y="382" text-anchor="middle" font-size="13" fill="#1a1d24">10개</text>
+  <path d="M416 360 V204.0 A3 3 0 0 1 419 201.0 H483 A3 3 0 0 1 486 204.0 V360 Z" fill="#0f4bd8" fill-opacity="0.35"/>
+  <text x="451" y="192.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">2.12%</text>
+  <text x="451" y="382" text-anchor="middle" font-size="13" fill="#1a1d24">20개</text>
+  <path d="M507 360 V207.8 A3 3 0 0 1 510 204.8 H574 A3 3 0 0 1 577 207.8 V360 Z" fill="#0f4bd8" fill-opacity="0.35"/>
+  <text x="542" y="195.8" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">2.07%</text>
+  <text x="542" y="382" text-anchor="middle" font-size="13" fill="#1a1d24">30개</text>
+  <path d="M598 360 V216.8 A3 3 0 0 1 601 213.8 H665 A3 3 0 0 1 668 216.8 V360 Z" fill="#0f4bd8" fill-opacity="0.35"/>
+  <text x="633" y="204.8" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1d24">1.95%</text>
+  <text x="633" y="382" text-anchor="middle" font-size="13" fill="#1a1d24">818개 전체</text>
+</svg>
